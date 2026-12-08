@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy policy – FreshList</title>
+  <meta name="description" content="How the FreshList browser extension handles your data." />
+  <link rel="icon" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="./"><img src="icon.png" alt="" width="32" height="32" />FreshList</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="./">Home</a>
+        <a href="calculator.html">Profit calculator</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="prose">
+      <h1>Privacy policy</h1>
+      <p class="muted">Last updated: 8 December 2026</p>
+
+      <p>FreshList is a browser extension for people who sell on Vinted. This policy explains what data it handles. In short: <strong>your data stays in your browser</strong>, there are no analytics or trackers, and nothing is sold or shared for advertising.</p>
+
+      <h2>Who we are</h2>
+      <p>FreshList is developed by Eren Çiçek. Contact: <a href="mailto:tinylegionstudio@gmail.com">tinylegionstudio@gmail.com</a>.</p>
+
+      <h2>Data stored on your device</h2>
+      <p>The extension stores the following in your browser's extension storage (<code>storage.local</code>). It never leaves your device unless stated below.</p>
+      <ul>
+        <li>Your settings: language, currency, selling costs and stale-item thresholds.</li>
+        <li>Items you choose to track: listing ID, title, link, price, favourites, dates, and the purchase cost and sale details you enter.</li>
+        <li>Which Vinted profile you marked as your own.</li>
+        <li>Your licence key and when it was last checked (Pro).</li>
+        <li>A daily counter for free translations.</li>
+        <li>Your Gemini API key, only if you add one (Chrome and Edge).</li>
+      </ul>
+      <p>Uninstalling the extension deletes this data. You can export it as a backup file at any time (Pro); the backup never includes your licence or API key.</p>
+
+      <h2>Vinted pages</h2>
+      <p>When you use the side panel, the extension reads the Vinted page open in your current tab (item title, description, price, favourites, upload time, wardrobe items) to show its tools. This happens inside your browser. FreshList does not post, buy, send messages or change anything on Vinted, and it does not read other websites.</p>
+
+      <h2>Data sent over the network</h2>
+      <table>
+        <thead><tr><th>When</th><th>What is sent</th><th>To whom</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>You enter a licence key, and about once a day while you have Pro</td><td>Your licence key and an internal activation ID</td><td>Polar.sh (our payment provider)</td><td>To check that your Pro licence is valid</td></tr>
+          <tr><td>You buy Pro</td><td>What you enter on the checkout page (e.g. email, payment details)</td><td>Polar.sh and its payment processor</td><td>To process your purchase; covered by Polar's own privacy policy</td></tr>
+          <tr><td>Only if you add your own Gemini API key and use AI suggestions</td><td>The listing's title and description, and your API key</td><td>Google (Gemini API)</td><td>To generate suggestions. On Google's free tier, Google may use this text to improve its products.</td></tr>
+        </tbody>
+      </table>
+      <p>Translation, language detection and on-device AI suggestions use Chrome's built-in AI models, which run on your computer. FreshList does not send that text to us.</p>
+
+      <h2>What we do not do</h2>
+      <ul>
+        <li>No analytics, telemetry, tracking pixels or advertising.</li>
+        <li>No selling or sharing of your data, and no use of it for credit or lending decisions.</li>
+        <li>No collection of your Vinted login, messages or payment details.</li>
+      </ul>
+
+      <h2>This website</h2>
+      <p>This site is a set of static pages. It uses no cookies and no analytics. The profit calculator runs entirely in your browser. The hosting provider may keep standard server logs.</p>
+
+      <h2>Your choices</h2>
+      <p>You can delete individual items in the extension, remove your licence key or API key in the settings, or uninstall the extension to remove all stored data. For questions or requests, contact us at the address above.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, we will update the date above and describe the change in the extension's release notes.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>FreshList is an independent tool. It is not affiliated with, endorsed by or sponsored by Vinted. Vinted is a trademark of its owner.</p>
+      <p>&copy; <span data-year></span> FreshList · <a href="privacy.html">Privacy policy</a></p>
+    </div>
+  </footer>
+  <script type="module" src="site.js"></script>
+</body>
+</html>

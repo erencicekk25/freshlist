@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Vinted profit calculator – FreshList</title>
+  <meta name="description" content="Work out your net profit and margin on a Vinted sale after purchase cost, seller fees, packaging and bumps. Free, runs in your browser." />
+  <link rel="icon" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="./"><img src="icon.png" alt="" width="32" height="32" />FreshList</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="./">Home</a>
+        <a href="calculator.html" aria-current="page">Profit calculator</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <h1 style="font-size:36px;margin:0 0 8px">Profit calculator</h1>
+      <p class="section-intro">How much do you really earn on a sale? Fill in your numbers. Nothing is sent anywhere; the calculation runs in your browser.</p>
+      <div class="calc">
+        <form id="calc" class="card" novalidate>
+          <div class="fields">
+            <label class="field full"><span>Currency</span>
+              <select id="currency">
+                <option>EUR</option><option>GBP</option><option>PLN</option><option>CZK</option>
+                <option>HUF</option><option>RON</option><option>SEK</option><option>DKK</option>
+              </select>
+            </label>
+            <label class="field"><span>Sale price</span><input name="sale" inputmode="decimal" value="25" /></label>
+            <label class="field"><span>Purchase cost</span><input name="purchase" inputmode="decimal" value="8" /></label>
+            <label class="field"><span>Seller fee (%)</span><input name="commission" inputmode="decimal" value="0" /><small>Check the current fees for your country.</small></label>
+            <label class="field"><span>Fixed fee per sale</span><input name="fixed" inputmode="decimal" value="0" /></label>
+            <label class="field"><span>Packaging</span><input name="packaging" inputmode="decimal" value="0.5" /></label>
+            <label class="field"><span>Bump spend</span><input name="bump" inputmode="decimal" value="0" /></label>
+          </div>
+          <p id="calc-error" class="error" role="alert" hidden>Use positive numbers, and a seller fee between 0 and 100%.</p>
+        </form>
+
+        <div class="result">
+          <div class="card" aria-live="polite">
+            <div class="muted">Net profit</div>
+            <div id="out-net" class="net">–</div>
+            <dl>
+              <dt>Seller fees</dt><dd id="out-fees">–</dd>
+              <dt>Total costs</dt><dd id="out-costs">–</dd>
+              <dt>Margin</dt><dd id="out-margin">–</dd>
+              <dt>Return on cost</dt><dd id="out-roi">–</dd>
+            </dl>
+          </div>
+          <div class="card cta-card">
+            <h3 style="margin:0 0 6px">Get this on every listing</h3>
+            <p class="muted" style="margin:0 0 14px">The FreshList extension shows your profit right on your Vinted item pages and keeps track of your costs and sales.</p>
+            <div class="actions">
+          <a class="button primary" data-store="chrome" href="#">Add to Chrome <span class="soon" hidden>(coming soon)</span></a>
+          <a class="button secondary" data-store="edge" href="#">Edge <span class="soon" hidden>(soon)</span></a>
+          <a class="button secondary" data-store="firefox" href="#">Firefox <span class="soon" hidden>(soon)</span></a>
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>FreshList is an independent tool. It is not affiliated with, endorsed by or sponsored by Vinted. Vinted is a trademark of its owner.</p>
+      <p>&copy; <span data-year></span> FreshList · <a href="privacy.html">Privacy policy</a></p>
+    </div>
+  </footer>
+  <script type="module" src="calculator.js"></script>
+  <script type="module" src="site.js"></script>
+</body>
+</html>
