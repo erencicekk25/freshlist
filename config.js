@@ -5,3 +5,10 @@ export const STORE_LINKS = {
   edge: '',
   firefox: '',
 };
+
+// Cubby (AI chat folders). Same rule: empty = "Coming soon".
+export const CUBBY_LINKS = {
+  chrome: '',
+  edge: '',
+  firefox: '',
+};

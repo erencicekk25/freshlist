@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy policy – Cubby</title>
+  <meta name="description" content="How the Cubby browser extension handles your data." />
+  <link rel="icon" href="icon.png" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="theme-cubby">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="./"><img class="round" src="icon.png" alt="" width="32" height="32" />Cubby</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../">Studio</a>
+        <a href="./">Cubby</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="prose">
+      <h1>Privacy policy</h1>
+      <p class="muted">Last updated: 11 December 2026</p>
+      <p><b>Cubby does not collect, sell or share any personal data.</b> Tiny Legion Studio has no servers for Cubby, no accounts, no analytics and no tracking. Everything Cubby stores stays in your browser on your device.</p>
+
+      <h2>What is stored on your device</h2>
+      <ul>
+        <li>Folders, prompts, tags, stars, notes and settings (browser extension storage).</li>
+        <li>For conversations you open on supported sites: the title, link, platform and, if you keep the setting on, the visible message text (IndexedDB), so you can search and export them. You can turn this off or delete all saved text in Settings.</li>
+        <li>A local count of the messages you send per platform per day (last 30 days).</li>
+      </ul>
+
+      <h2>The only network request</h2>
+      <p>If you buy Pro and enter a license key, Cubby sends <b>only that license key</b> (and our organization id) to our payment provider <b>Polar</b> (<code>api.polar.sh</code>) to verify it, about once a day. Polar's privacy policy applies to your purchase: <a href="https://polar.sh/legal/privacy">polar.sh/legal/privacy</a>. Cubby asks for permission to contact Polar only when you activate a key.</p>
+      <p>Links you click (for example "Buy" or a conversation link) open in your browser like any other link.</p>
+
+      <h2>Optional sync</h2>
+      <p>If you turn on sync (Pro), folders, prompts and conversation links (not message text or notes) are stored in your browser's own sync storage (for example your Google or Firefox account). We cannot see this data.</p>
+
+      <h2>On-device AI</h2>
+      <p>Summaries and tag suggestions use the AI model built into your browser. The text never leaves your device.</p>
+
+      <h2>Permissions</h2>
+      <table>
+        <tr><th>Permission</th><th>Why</th></tr>
+        <tr><td>Access to the 7 AI sites</td><td>To show the folder button, the prompt menu and the toolbar, and to read the conversation you are viewing.</td></tr>
+        <tr><td>storage</td><td>To keep your folders, prompts and settings.</td></tr>
+        <tr><td>alarms</td><td>For the daily license check and trial reminders.</td></tr>
+        <tr><td>scripting</td><td>Only right after Cubby is installed or updated: to start Cubby in AI tabs that were already open, so you don't have to reload them.</td></tr>
+        <tr><td>sidePanel (Chrome, Edge)</td><td>To show the Cubby panel.</td></tr>
+        <tr><td>api.polar.sh (optional)</td><td>Requested when you activate a key, for license verification.</td></tr>
+      </table>
+
+      <h2>Your control</h2>
+      <p>Uninstalling Cubby removes all its data from your browser. You can export a full backup (JSON) at any time.</p>
+
+      <h2>Contact</h2>
+      <p>Tiny Legion Studio · <a href="mailto:support.tinylegionstudio@gmail.com">support.tinylegionstudio@gmail.com</a></p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Cubby is an independent extension, not affiliated with OpenAI, Anthropic, Google, Perplexity, xAI or DeepSeek. Product names are used only to describe compatibility.</p>
+      <p>&copy; <span data-year></span> <a href="../">Tiny Legion Studio</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <a href="mailto:support.tinylegionstudio@gmail.com">support.tinylegionstudio@gmail.com</a></p>
+    </div>
+  </footer>
+  <script type="module" src="../site.js"></script>
+</body>
+</html>

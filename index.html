@@ -3,79 +3,87 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FreshList – Profit calculator and seller tools for Vinted</title>
-  <meta name="description" content="See your real profit on every Vinted sale, spot listings that aren't selling and translate listings. Free browser extension with an optional Pro plan." />
-  <link rel="icon" href="icon.png" />
+  <title>Tiny Legion Studio – Small, useful software and games</title>
+  <meta name="description" content="Tiny Legion Studio is an independent studio making focused browser extensions and games: Cubby, FreshList and AntFront." />
+  <link rel="icon" href="studio.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body class="theme-studio">
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="./"><img src="icon.png" alt="" width="32" height="32" />FreshList</a>
+      <a class="logo" href="./"><img class="round" src="studio.png" alt="" width="32" height="32" />Tiny Legion Studio</a>
       <nav class="site-nav" aria-label="Main">
         <a href="./" aria-current="page">Home</a>
-        <a href="calculator.html">Profit calculator</a>
-        <a href="privacy.html">Privacy</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
   <main>
     <div class="wrap">
-      <section class="hero">
-        <h1>Know your real profit on every Vinted sale.</h1>
-        <p class="lede">FreshList is a browser extension for people who resell on Vinted. It sits next to the page, shows what you actually earn after costs, flags listings that aren't selling, and helps you write for buyers in other languages.</p>
-        <div class="actions">
-          <a class="button primary" data-store="chrome" href="#">Add to Chrome <span class="soon" hidden>(coming soon)</span></a>
-          <a class="button secondary" data-store="edge" href="#">Edge <span class="soon" hidden>(soon)</span></a>
-          <a class="button secondary" data-store="firefox" href="#">Firefox <span class="soon" hidden>(soon)</span></a>
+      <section class="hero split">
+        <div>
+          <h1>Small software, built with care.</h1>
+          <p class="lede">Tiny Legion Studio is an independent studio. We make focused browser extensions and games that do one job well, respect your privacy and never get in your way.</p>
+          <div class="actions">
+            <a class="button primary" href="#products">See our products</a>
+            <a class="button secondary" href="mailto:support.tinylegionstudio@gmail.com">Get in touch</a>
+          </div>
         </div>
-        <p class="muted"><a href="calculator.html">Or try the free profit calculator in your browser →</a></p>
+        <img class="hero-mark" src="studio-512.png" alt="Tiny Legion Studio logo" width="168" height="168" />
       </section>
 
-      <section aria-labelledby="free">
-        <h2 id="free">Free, for every seller</h2>
-        <p class="section-intro">No account needed. Your data stays in your browser.</p>
-        <div class="grid">
-          <article class="card"><span class="tag">Free</span><h3>Profit calculator</h3><p>Enter what you paid. FreshList subtracts seller fees, packaging and bumps (you set them per country) and shows net profit and margin, plus a small badge under the price on your item pages.</p></article>
-          <article class="card"><span class="tag">Free</span><h3>Stale listing tracker</h3><p>Keep a list of your wardrobe with age and favourites, and see which items have been online for long with few favourites.</p></article>
-          <article class="card"><span class="tag">Free</span><h3>Translation</h3><p>Translate a listing's title and description with Chrome's on-device translator. 5 translations per day.</p></article>
+      <section id="products" aria-labelledby="products-title">
+        <h2 id="products-title">Products</h2>
+        <p class="section-intro">Each one is small on purpose: a clear job, a free version that's genuinely useful and an optional upgrade for people who use it a lot.</p>
+        <div class="products">
+          <article class="product">
+            <header><img src="cubby/icon.png" alt="" width="48" height="48" /><div><span class="tag">Browser extension</span><h3>Cubby</h3></div></header>
+            <p>One side panel for all your AI chats. Folders, instant search, a <code>//</code> prompt library and export for ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek and Google AI Studio.</p>
+            <div class="links">
+              <a class="button primary" href="cubby/">Learn more</a>
+              <span class="status">Coming soon to Chrome, Edge and Firefox</span>
+            </div>
+          </article>
+          <article class="product">
+            <header><img src="icon.png" alt="" width="48" height="48" /><div><span class="tag">Browser extension</span><h3>FreshList</h3></div></header>
+            <p>A seller assistant for Vinted. See your real profit on every sale, spot listings that aren't selling and translate listings for buyers abroad.</p>
+            <div class="links">
+              <a class="button primary" href="freshlist.html">Learn more</a>
+              <a class="button secondary" data-store="chrome" href="#">Add to Chrome <span class="soon" hidden>(coming soon)</span></a>
+            </div>
+          </article>
+          <article class="product">
+            <header><span class="mark ant" aria-hidden="true">A</span><div><span class="tag">Game</span><h3>AntFront</h3></div></header>
+            <p>Our first game, a quick strategy game. We're putting the finishing touches on it now.</p>
+            <div class="links">
+              <span class="status">Coming soon</span>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section aria-labelledby="pro">
-        <h2 id="pro">Pro, when you sell a lot</h2>
-        <p class="section-intro">An optional paid upgrade: monthly or yearly subscription, or a one-time lifetime licence. Free features keep working without it. Prices are shown on the secure checkout page (sold through Polar.sh, which handles payment and taxes).</p>
-        <div class="grid">
-          <article class="card"><span class="tag pro">Pro</span><h3>Unlimited translations</h3><p>Translate as many listings as you like.</p></article>
-          <article class="card"><span class="tag pro">Pro</span><h3>AI listing suggestions</h3><p>Clearer titles and descriptions in the listing's own language. It never invents brand, size or condition.</p></article>
-          <article class="card"><span class="tag pro">Pro</span><h3>Sales analytics</h3><p>Revenue, costs, net profit, margin and days to sell, month by month.</p></article>
-          <article class="card"><span class="tag pro">Pro</span><h3>CSV export and backups</h3><p>Open your numbers in a spreadsheet and move your data to another computer.</p></article>
-        </div>
-      </section>
-
-      <section aria-labelledby="trust">
-        <h2 id="trust">An assistant, not a bot</h2>
+      <section aria-labelledby="how">
+        <h2 id="how">How we build</h2>
         <ul class="checklist">
-          <li>FreshList never posts, buys, sends messages or changes anything on Vinted for you.</li>
-          <li>It only reads Vinted pages while you use it, inside your browser.</li>
-          <li>No analytics, no tracking, no ads and no affiliate links.</li>
-          <li>Minimal permissions: storage, the side panel and Vinted's own domains.</li>
+          <li>Your data stays on your device. No accounts unless a feature truly needs one.</li>
+          <li>No ads, no analytics and no tracking in our products.</li>
+          <li>Minimal permissions: we only ask for what a feature uses.</li>
+          <li>Honest pricing: a useful free version, and paid upgrades that are clear about what they include.</li>
+          <li>Assistants, not bots: our tools never act on websites on your behalf without you.</li>
         </ul>
       </section>
 
-      <section aria-labelledby="faq">
-        <h2 id="faq">Questions</h2>
-        <details><summary>Is FreshList made by Vinted?</summary><p>No. FreshList is an independent tool and is not affiliated with, endorsed by or sponsored by Vinted.</p></details>
-        <details><summary>Where is my data stored?</summary><p>In your browser's extension storage, on your device. Read the <a href="privacy.html">privacy policy</a> for the few cases where something is sent over the network.</p></details>
-        <details><summary>Which browsers are supported?</summary><p>Chrome and Edge on desktop, and Firefox 140 or newer. Translation and AI suggestions need Chrome's built-in AI (Chrome 138+ on a computer that meets Google's requirements) and are not available in Firefox.</p></details>
-        <details><summary>How do I cancel Pro?</summary><p>Subscriptions are managed in the Polar customer portal, linked from the extension's popup. Cancelling keeps Pro until the end of the paid period.</p></details>
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>Questions, bug reports or ideas? Email us at <a href="mailto:support.tinylegionstudio@gmail.com">support.tinylegionstudio@gmail.com</a>. We read every message.</p>
       </section>
     </div>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <p>FreshList is an independent tool. It is not affiliated with, endorsed by or sponsored by Vinted. Vinted is a trademark of its owner.</p>
-      <p>&copy; <span data-year></span> FreshList · <a href="privacy.html">Privacy policy</a></p>
+      <p>Our products are independent and are not affiliated with, endorsed by or sponsored by the services they work with. Product names are trademarks of their owners.</p>
+      <p>&copy; <span data-year></span> Tiny Legion Studio · <a href="cubby/privacy.html">Cubby privacy</a> · <a href="privacy.html">FreshList privacy</a></p>
     </div>
   </footer>
   <script type="module" src="site.js"></script>

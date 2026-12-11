@@ -1,8 +1,10 @@
-import { STORE_LINKS } from './config.js';
+import { CUBBY_LINKS, STORE_LINKS } from './config.js';
 
 // Store buttons: show the link if published, otherwise a "coming soon" note.
+// data-product="cubby" uses Cubby's links; anything else is FreshList.
 for (const el of document.querySelectorAll('[data-store]')) {
-  const url = STORE_LINKS[el.dataset.store];
+  const links = el.dataset.product === 'cubby' ? CUBBY_LINKS : STORE_LINKS;
+  const url = links[el.dataset.store];
   if (url) {
     el.href = url;
   } else {
